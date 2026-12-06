@@ -37,3 +37,25 @@ Accessible : navigation simple, images avec descriptions, lecture possible sur t
 | Menu vers les étapes	| Images ou liens cliquables qui ouvrent la page de l'étape, vers un id précis |
 | Liens externes	| Articles et vidéos de référence [à lister] |
 | Convention de nommage	| Fichiers, classes et id en minuscules, sans accent, séparés par des tirets |
+
+## Fichiers fournis
+```
+Brief-projet-2-Plant-Digital-Nursery/
+├── images/
+├── videos/          
+├── contact.html   
+├── etapes.html
+├── index.html
+├── menu.html
+├── ressources.html
+├── script.js
+└── style.css              
+```
+
+
+### Sources agronomiques
+1. Yarou B. B. et al., Comment réussir sa pépinière en maraîchage, CIRAD/WorldVeg, 2023.
+2. CRA Niamey et FCMN, Fiche technique pour la culture de la laitue, 2023.
+3. Chambres d'agriculture, Culture biologique des laitues, 2013.
+4. Projet INTEGRE, Fiche technique en agriculture biologique : la pépinière.
+5. Leblanc M., L'endurcissement des transplants de légumes, MAPAQ.
